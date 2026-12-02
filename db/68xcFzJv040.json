@@ -63,5 +63,311 @@
   "lichessMasters": {
     "reason": "NOT_FOUND",
     "retrievedAt": "2026-11-22T17:08:22.502Z"
-  }
+  },
+  "lichessGameEval": [
+    {
+      "id": "zWWrAd0U",
+      "rated": false,
+      "variant": "standard",
+      "speed": "correspondence",
+      "perf": "correspondence",
+      "createdAt": 1779046428725,
+      "lastMoveAt": 1779046428725,
+      "status": "started",
+      "source": "import",
+      "players": {
+        "white": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 1,
+            "mistake": 1,
+            "blunder": 0,
+            "acpl": 20,
+            "accuracy": 93
+          }
+        },
+        "black": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 1,
+            "mistake": 2,
+            "blunder": 1,
+            "acpl": 40,
+            "accuracy": 84
+          }
+        }
+      },
+      "opening": {
+        "eco": "B90",
+        "name": "Sicilian Defense: Najdorf Variation",
+        "ply": 10
+      },
+      "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 f3 e5 Nb3 Be6 Be3 Be7 Qd2 h5 Be2 Nbd7 Nd5 Bxd5 exd5 Qc7 c4 a5 Rd1 h4 O-O O-O Rfe1 Nh5 Nc1 f5 b3 b6 Bd3 Qd8 Ne2 Qe8 Bc2 Qg6 Kh1 Rac8 Ng1 Nc5 Nh3 Bf6 Rf1 Rfe8 Rde1 Qh7 a3 a4 b4 Nb3 Qe2 Bd8 Qd3 e4 fxe4 Rxe4 Bg1 Rcxc4 Rxe4 Rxe4 Qb5 Qg6 Bxe4 fxe4 Be3 Bf6 Qxa4 Nd4 Rxf6",
+      "pgn": "[Event \"Import\"]\n[Site \"https://lichess.org/game/zWWrAd0U\"]\n[Date \"2026.05.17\"]\n[Round \"-\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n[GameId \"zWWrAd0U\"]\n[UTCDate \"2026.05.17\"]\n[UTCTime \"19:33:48\"]\n[WhiteElo \"?\"]\n[BlackElo \"?\"]\n[Variant \"Standard\"]\n[TimeControl \"-\"]\n[ECO \"B90\"]\n[Opening \"Sicilian Defense: Najdorf Variation\"]\n[Termination \"Unterminated\"]\n\n1. e4 { [%eval 0.18] } 1... c5 { [%eval 0.32] } 2. Nf3 { [%eval 0.2] } 2... d6 { [%eval 0.31] } 3. d4 { [%eval 0.22] } 3... cxd4 { [%eval 0.19] } 4. Nxd4 { [%eval 0.18] } 4... Nf6 { [%eval 0.31] } 5. Nc3 { [%eval 0.32] } 5... a6 { [%eval 0.25] } 6. f3 { [%eval 0.13] } 6... e5 { [%eval 0.4] } 7. Nb3 { [%eval 0.24] } 7... Be6 { [%eval 0.23] } 8. Be3 { [%eval 0.35] } 8... Be7 { [%eval 0.24] } 9. Qd2 { [%eval 0.21] } 9... h5 { [%eval 0.24] } 10. Be2 { [%eval 0.23] } 10... Nbd7 { [%eval 0.37] } 11. Nd5 { [%eval 0.28] } 11... Bxd5 { [%eval 0.28] } 12. exd5 { [%eval 0.38] } 12... Qc7 { [%eval 0.37] } 13. c4 { [%eval 0.38] } 13... a5 { [%eval 0.38] } 14. Rd1 { [%eval 0.32] } 14... h4 { [%eval 0.26] } 15. O-O { [%eval 0.1] } 15... O-O { [%eval 0.35] } 16. Rfe1 { [%eval -0.15] } 16... Nh5 { [%eval 0.25] } 17. Nc1 { [%eval 0.29] } 17... f5 { [%eval 0.19] } 18. b3 { [%eval 0.26] } 18... b6 { [%eval 0.43] } 19. Bd3 { [%eval 0.31] } 19... Qd8 { [%eval 0.38] } 20. Ne2 { [%eval 0.35] } 20... Qe8 { [%eval 0.41] } 21. Bc2 { [%eval 0.32] } 21... Qg6 { [%eval 0.41] } 22. Kh1 { [%eval 0.37] } 22... Rac8 { [%eval 0.57] } 23. Ng1 { [%eval 0.53] } 23... Nc5 { [%eval 0.97] } 24. Nh3 { [%eval 0.96] } 24... Bf6 { [%eval 1.04] } 25. Rf1 { [%eval 0.78] } 25... Rfe8 { [%eval 0.93] } 26. Rde1 { [%eval 1.08] } 26... Qh7 { [%eval 1.1] } 27. a3 { [%eval 1.12] } 27... a4 { [%eval 2.49] } 28. b4 { [%eval 2.44] } 28... Nb3 { [%eval 2.16] } 29. Qe2 { [%eval 1.3] } 29... Bd8 { [%eval 1.55] } 30. Qd3 { [%eval 1.36] } 30... e4 { [%eval 3.79] } 31. fxe4 { [%eval 3.86] } 31... Rxe4 { [%eval 7.42] } 32. Bg1 { [%eval 4.31] } 32... Rcxc4 { [%eval 6.77] } 33. Rxe4 { [%eval 6.45] } 33... Rxe4 { [%eval 7.29] } 34. Qb5 { [%eval 7.14] } 34... Qg6 { [%eval 7.41] } 35. Bxe4 { [%eval 7.4] } 35... fxe4 { [%eval 6.86] } 36. Be3 { [%eval 7.21] } 36... Bf6 { [%eval 7.9] } 37. Qxa4 { [%eval 7.64] } 37... Nd4 { [%eval 7.66] } 38. Rxf6 { [%eval 6.79] } *\n\n\n",
+      "analysis": [
+        {
+          "eval": 18
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 20
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 19
+        },
+        {
+          "eval": 18
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 25
+        },
+        {
+          "eval": 13
+        },
+        {
+          "eval": 40
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 23
+        },
+        {
+          "eval": 35
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 21
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 23
+        },
+        {
+          "eval": 37
+        },
+        {
+          "eval": 28
+        },
+        {
+          "eval": 28
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 37
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 26
+        },
+        {
+          "eval": 10
+        },
+        {
+          "eval": 35
+        },
+        {
+          "eval": -15
+        },
+        {
+          "eval": 25
+        },
+        {
+          "eval": 29
+        },
+        {
+          "eval": 19
+        },
+        {
+          "eval": 26
+        },
+        {
+          "eval": 43
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 35
+        },
+        {
+          "eval": 41
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 41
+        },
+        {
+          "eval": 37
+        },
+        {
+          "eval": 57
+        },
+        {
+          "eval": 53
+        },
+        {
+          "eval": 97
+        },
+        {
+          "eval": 96
+        },
+        {
+          "eval": 104
+        },
+        {
+          "eval": 78
+        },
+        {
+          "eval": 93
+        },
+        {
+          "eval": 108
+        },
+        {
+          "eval": 110
+        },
+        {
+          "eval": 112
+        },
+        {
+          "eval": 249,
+          "best": "c8a8",
+          "variation": "Ra8 b4 axb4 axb4 Nd7 Qd1 Ra7 Ba4 Rc8 Bc6 Qg6 Qe2",
+          "judgment": {
+            "name": "Mistake",
+            "comment": "Mistake. Ra8 was best."
+          }
+        },
+        {
+          "eval": 244
+        },
+        {
+          "eval": 216
+        },
+        {
+          "eval": 130,
+          "best": "d2d3",
+          "variation": "Qd3 e4 fxe4 fxe4 Qe2 Bc3 Rd1 Nf6 Nf4 Qf5 Bxb6 Qg4",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Qd3 was best."
+          }
+        },
+        {
+          "eval": 155
+        },
+        {
+          "eval": 136
+        },
+        {
+          "eval": 379,
+          "best": "e8f8",
+          "variation": "Rf8 Bxb3 axb3 Qxb3 f4 Bd2 g5 a4 Qg6 a5 bxa5 bxa5",
+          "judgment": {
+            "name": "Blunder",
+            "comment": "Blunder. Rf8 was best."
+          }
+        },
+        {
+          "eval": 386
+        },
+        {
+          "eval": 742,
+          "best": "f5e4",
+          "variation": "fxe4 Qe2 Qg6 Nf4 Nxf4 Rxf4 Bf6 Bxb6 Bc3 Rd1 h3 gxh3",
+          "judgment": {
+            "name": "Mistake",
+            "comment": "Mistake. fxe4 was best."
+          }
+        },
+        {
+          "eval": 431,
+          "best": "c4c5",
+          "variation": "c5 Bf6 Qa6 Ree8 Bxf5 Qxf5 Rxf5 bxc5 Bf2 Rxe1+ Bxe1 Rd8",
+          "judgment": {
+            "name": "Mistake",
+            "comment": "Mistake. c5 was best."
+          }
+        },
+        {
+          "eval": 677,
+          "best": "e4e1",
+          "variation": "Rxe1 Rxe1 Bf6 Qe2 Be5 Bxb6 Qg6 Bg1 Bd4 Rd1 Bxg1 Kxg1",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Rxe1 was best."
+          }
+        },
+        {
+          "eval": 645
+        },
+        {
+          "eval": 729
+        },
+        {
+          "eval": 714
+        },
+        {
+          "eval": 741
+        },
+        {
+          "eval": 740
+        },
+        {
+          "eval": 686
+        },
+        {
+          "eval": 721
+        },
+        {
+          "eval": 790
+        },
+        {
+          "eval": 764
+        },
+        {
+          "eval": 766
+        },
+        {
+          "eval": 679
+        }
+      ],
+      "import": {}
+    }
+  ]
 }
