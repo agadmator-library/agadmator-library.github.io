@@ -73,5 +73,461 @@
   "lichessMasters": {
     "reason": "NOT_FOUND",
     "retrievedAt": "2026-11-25T19:15:43.998Z"
-  }
+  },
+  "lichessGameEval": [
+    {
+      "id": "ONno2gem",
+      "rated": false,
+      "variant": "standard",
+      "speed": "correspondence",
+      "perf": "correspondence",
+      "createdAt": 1790775494536,
+      "lastMoveAt": 1790775494536,
+      "status": "started",
+      "source": "import",
+      "players": {
+        "white": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 2,
+            "mistake": 0,
+            "blunder": 0,
+            "acpl": 7,
+            "accuracy": 97
+          }
+        },
+        "black": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 3,
+            "mistake": 0,
+            "blunder": 0,
+            "acpl": 7,
+            "accuracy": 97
+          }
+        }
+      },
+      "opening": {
+        "eco": "C78",
+        "name": "Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation",
+        "ply": 10
+      },
+      "moves": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Bc5 c3 b5 Bb3 d6 a4 Bb7 d4 Bb6 Bg5 h6 Bxf6 Qxf6 Bd5 O-O dxe5 dxe5 Qe2 Na5 Nbd2 c6 Ba2 bxa4 Qd1 c5 Bd5 Bxd5 exd5 Qd8 Nxe5 Bc7 Ndf3 Re8 Re1 Bxe5 Nxe5 f6 Ng6 Qd7 Rxe8+ Rxe8 h4 Nb3 Rb1 Qf5 h5 c4 d6 Kf7 d7 Rd8 Qe2 Qe6 Qxe6+ Kxe6 Rd1 Nc5 Nf4+ Ke7 Ng6+ Kf7 Rd4 Nd3 Rxc4 Nxb2 Rc6 Rxd7 Rxa6 Rc7 Nf4 Rxc3 Ra7+ Ke8 Ne6 a3 Nxg7+ Kd8 Nf5 Kc8 Nd6+ Kb8 Ra6 Nd3 Nb5 Rc1+ Kh2 Nxf2 Rxa3 Rh1+ Kg3 Rxh5 Nd6 Rd5 Rb3+ Ka8 Kxf2 Rxd6 Ke3 Rd5 Kf4 Rd4+ Kf5 Rd5+ Kf4 Rd4+ Kg3 Rd5 Kh4 Rg5 g3 f5 Rb6 Rg4+ Kh3 h5 Rh6 f4 gxf4",
+      "pgn": "[Event \"Import\"]\n[Site \"https://lichess.org/game/ONno2gem\"]\n[Date \"2026.09.30\"]\n[Round \"-\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n[GameId \"ONno2gem\"]\n[UTCDate \"2026.09.30\"]\n[UTCTime \"13:38:14\"]\n[WhiteElo \"?\"]\n[BlackElo \"?\"]\n[Variant \"Standard\"]\n[TimeControl \"-\"]\n[ECO \"C78\"]\n[Opening \"Ruy Lopez: Morphy Defense, Neo-Arkhangelsk Variation\"]\n[Termination \"Unterminated\"]\n\n1. e4 { [%eval 0.18] } 1... e5 { [%eval 0.22] } 2. Nf3 { [%eval 0.18] } 2... Nc6 { [%eval 0.22] } 3. Bb5 { [%eval 0.15] } 3... a6 { [%eval 0.21] } 4. Ba4 { [%eval 0.11] } 4... Nf6 { [%eval 0.28] } 5. O-O { [%eval 0.16] } 5... Bc5 { [%eval 0.26] } 6. c3 { [%eval 0.22] } 6... b5 { [%eval 0.25] } 7. Bb3 { [%eval 0.29] } 7... d6 { [%eval 0.29] } 8. a4 { [%eval 0.16] } 8... Bb7 { [%eval 0.24] } 9. d4 { [%eval 0.2] } 9... Bb6 { [%eval 0.26] } 10. Bg5 { [%eval 0.1] } 10... h6 { [%eval 0.11] } 11. Bxf6 { [%eval 0.09] } 11... Qxf6 { [%eval 0.18] } 12. Bd5 { [%eval 0.11] } 12... O-O { [%eval 0.17] } 13. dxe5 { [%eval 0.13] } 13... dxe5 { [%eval 0.15] } 14. Qe2 { [%eval -0.04] } 14... Na5 { [%eval 0.8] } 15. Nbd2 { [%eval 0.0] } 15... c6 { [%eval 0.0] } 16. Ba2 { [%eval 0.0] } 16... bxa4 { [%eval -0.03] } 17. Qd1 { [%eval -0.06] } 17... c5 { [%eval 0.63] } 18. Bd5 { [%eval 0.53] } 18... Bxd5 { [%eval 0.62] } 19. exd5 { [%eval 0.67] } 19... Qd8 { [%eval 0.49] } 20. Nxe5 { [%eval 0.46] } 20... Bc7 { [%eval 0.42] } 21. Ndf3 { [%eval 0.43] } 21... Re8 { [%eval 0.46] } 22. Re1 { [%eval 0.24] } 22... Bxe5 { [%eval 0.31] } 23. Nxe5 { [%eval 0.38] } 23... f6 { [%eval 0.4] } 24. Ng6 { [%eval 0.46] } 24... Qd7 { [%eval 1.12] } 25. Rxe8+ { [%eval 0.19] } 25... Rxe8 { [%eval 0.32] } 26. h4 { [%eval 0.3] } 26... Nb3 { [%eval 0.38] } 27. Rb1 { [%eval 0.0] } 27... Qf5 { [%eval 0.0] } 28. h5 { [%eval 0.0] } 28... c4 { [%eval 0.0] } 29. d6 { [%eval -0.16] } 29... Kf7 { [%eval 0.22] } 30. d7 { [%eval 0.32] } 30... Rd8 { [%eval 0.31] } 31. Qe2 { [%eval 0.0] } 31... Qe6 { [%eval 0.0] } 32. Qxe6+ { [%eval 0.0] } 32... Kxe6 { [%eval 0.03] } 33. Rd1 { [%eval 0.02] } 33... Nc5 { [%eval 0.03] } 34. Nf4+ { [%eval 0.03] } 34... Ke7 { [%eval 0.09] } 35. Ng6+ { [%eval 0.0] } 35... Kf7 { [%eval 0.0] } 36. Rd4 { [%eval 0.0] } 36... Nd3 { [%eval 0.0] } 37. Rxc4 { [%eval -0.12] } 37... Nxb2 { [%eval -0.02] } 38. Rc6 { [%eval -0.1] } 38... Rxd7 { [%eval 0.0] } 39. Rxa6 { [%eval 0.0] } 39... Rc7 { [%eval 0.0] } 40. Nf4 { [%eval 0.0] } 40... Rxc3 { [%eval 0.03] } 41. Ra7+ { [%eval 0.0] } 41... Ke8 { [%eval 0.01] } 42. Ne6 { [%eval 0.0] } 42... a3 { [%eval 0.05] } 43. Nxg7+ { [%eval 0.02] } 43... Kd8 { [%eval 0.03] } 44. Nf5 { [%eval 0.03] } 44... Kc8 { [%eval 0.0] } 45. Nd6+ { [%eval 0.02] } 45... Kb8 { [%eval 0.03] } 46. Ra6 { [%eval 0.02] } 46... Nd3 { [%eval 0.05] } 47. Nb5 { [%eval 0.0] } 47... Rc1+ { [%eval 0.0] } 48. Kh2 { [%eval 0.0] } 48... Nxf2 { [%eval 0.07] } 49. Rxa3 { [%eval 0.03] } 49... Rh1+ { [%eval 0.01] } 50. Kg3 { [%eval 0.0] } 50... Rxh5 { [%eval 0.0] } 51. Nd6 { [%eval 0.01] } 51... Rd5 { [%eval 0.0] } 52. Rb3+ { [%eval 0.0] } 52... Ka8 { [%eval 0.0] } 53. Kxf2 { [%eval 0.0] } 53... Rxd6 { [%eval 0.0] } 54. Ke3 { [%eval 0.0] } 54... Rd5 { [%eval -0.01] } 55. Kf4 { [%eval 0.0] } 55... Rd4+ { [%eval 0.0] } 56. Kf5 { [%eval 0.0] } 56... Rd5+ { [%eval 0.0] } 57. Kf4 { [%eval 0.0] } 57... Rd4+ { [%eval 0.0] } 58. Kg3 { [%eval 0.0] } 58... Rd5 { [%eval 0.0] } 59. Kh4 { [%eval 0.0] } 59... Rg5 { [%eval 0.0] } 60. g3 { [%eval 0.0] } 60... f5 { [%eval 0.0] } 61. Rb6 { [%eval 0.0] } 61... Rg4+ { [%eval 0.0] } 62. Kh3 { [%eval 0.0] } 62... h5 { [%eval 0.0] } 63. Rh6 { [%eval 0.0] } 63... f4 { [%eval 0.0] } 64. gxf4 { [%eval 0.0] } *\n\n\n",
+      "analysis": [
+        {
+          "eval": 18
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 18
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 15
+        },
+        {
+          "eval": 21
+        },
+        {
+          "eval": 11
+        },
+        {
+          "eval": 28
+        },
+        {
+          "eval": 16
+        },
+        {
+          "eval": 26
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 25
+        },
+        {
+          "eval": 29
+        },
+        {
+          "eval": 29
+        },
+        {
+          "eval": 16
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 20
+        },
+        {
+          "eval": 26
+        },
+        {
+          "eval": 10
+        },
+        {
+          "eval": 11
+        },
+        {
+          "eval": 9
+        },
+        {
+          "eval": 18
+        },
+        {
+          "eval": 11
+        },
+        {
+          "eval": 17
+        },
+        {
+          "eval": 13
+        },
+        {
+          "eval": 15
+        },
+        {
+          "eval": -4
+        },
+        {
+          "eval": 80,
+          "best": "b5a4",
+          "variation": "bxa4 Qc4 Nd8 Qxa4 c6 Bc4 Bc7 Qc2 a5 Nbd2 Ne6 b4",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. bxa4 was best."
+          }
+        },
+        {
+          "eval": 0,
+          "best": "d5b7",
+          "variation": "Bxb7 Nxb7 axb5 axb5 Rxa8 Rxa8 Qxb5 Qe6 Nbd2 f6 g3 Kh7",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Bxb7 was best."
+          }
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": -3
+        },
+        {
+          "eval": -6
+        },
+        {
+          "eval": 63,
+          "best": "b7c8",
+          "variation": "Bc8 Qxa4 Nb7 b4 a5 h3 Bd7 Nc4 Bc7 Rfd1 Rfd8 Bb3",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Bc8 was best."
+          }
+        },
+        {
+          "eval": 53
+        },
+        {
+          "eval": 62
+        },
+        {
+          "eval": 67
+        },
+        {
+          "eval": 49
+        },
+        {
+          "eval": 46
+        },
+        {
+          "eval": 42
+        },
+        {
+          "eval": 43
+        },
+        {
+          "eval": 46
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 40
+        },
+        {
+          "eval": 46
+        },
+        {
+          "eval": 112,
+          "best": "e8e1",
+          "variation": "Rxe1+ Qxe1 Qd7 Qf1 Re8 g3 Qxd5 Qxa6 Qe4 Qxa5 Qxg6 Qxa4",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Rxe1+ was best."
+          }
+        },
+        {
+          "eval": 19,
+          "best": "d1c2",
+          "variation": "Qc2 c4 g3 Nb3 Rxe8+ Rxe8 Rd1 Nc5 Nf4 f5 d6 g5",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Qc2 was best."
+          }
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 30
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": -16
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 2
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 9
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": -12
+        },
+        {
+          "eval": -2
+        },
+        {
+          "eval": -10
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 1
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 5
+        },
+        {
+          "eval": 2
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 2
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 2
+        },
+        {
+          "eval": 5
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 7
+        },
+        {
+          "eval": 3
+        },
+        {
+          "eval": 1
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 1
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": -1
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        }
+      ],
+      "import": {}
+    }
+  ]
 }
