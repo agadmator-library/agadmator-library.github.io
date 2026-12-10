@@ -69,5 +69,365 @@
   "lichessMasters": {
     "reason": "NOT_FOUND",
     "retrievedAt": "2026-12-03T11:32:19.268Z"
-  }
+  },
+  "lichessGameEval": [
+    {
+      "id": "Dh4H4TZI",
+      "rated": false,
+      "variant": "standard",
+      "speed": "correspondence",
+      "perf": "correspondence",
+      "createdAt": 1789840723425,
+      "lastMoveAt": 1789840723425,
+      "status": "started",
+      "source": "import",
+      "players": {
+        "white": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 0,
+            "mistake": 0,
+            "blunder": 0,
+            "acpl": 14,
+            "accuracy": 96
+          }
+        },
+        "black": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 5,
+            "mistake": 0,
+            "blunder": 0,
+            "acpl": 35,
+            "accuracy": 90
+          }
+        }
+      },
+      "opening": {
+        "eco": "C42",
+        "name": "Petrov's Defense: Nimzowitsch Attack",
+        "ply": 9
+      },
+      "moves": "e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nf6 d4 Be7 Bd3 O-O h3 Re8 O-O h6 Re1 Bf8 Rxe8 Qxe8 Bf4 Nc6 Qd2 Ne7 Re1 Be6 Ne2 Bd5 Nh2 Qd7 c4 Be6 g4 d5 c5 Ne4 Qc1 Nc6 f3 Nf6 Be3 Re8 f4 Qd8 Nf3 Ne4 f5 Bc8 Nf4 Nb8 b4 c6 Ne5 Nf6 Bf2 Nbd7 Kg2 Re7 Bh4 Qc7 Nxf7 Rxf7 Ne6 Qb8 Bg3 Qa8 Nc7 Qb8 Ne6 Qa8 Nc7 Qb8 Nxd5 Qa8 Nc7 Qb8 Ne6 Qa8 Nc7 Qb8 Bc4 b5 Bxf7+ Kxf7 Qe3 Kg8 Qb3+ Kh8 Qf7 Bb7 Ne8 Qd8 Bc7",
+      "pgn": "[Event \"Import\"]\n[Site \"https://lichess.org/game/Dh4H4TZI\"]\n[Date \"2026.09.19\"]\n[Round \"-\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n[GameId \"Dh4H4TZI\"]\n[UTCDate \"2026.09.19\"]\n[UTCTime \"17:58:43\"]\n[WhiteElo \"?\"]\n[BlackElo \"?\"]\n[Variant \"Standard\"]\n[TimeControl \"-\"]\n[ECO \"C42\"]\n[Opening \"Petrov's Defense: Nimzowitsch Attack\"]\n[Termination \"Unterminated\"]\n\n1. e4 { [%eval 0.18] } 1... e5 { [%eval 0.22] } 2. Nf3 { [%eval 0.18] } 2... Nf6 { [%eval 0.34] } 3. Nxe5 { [%eval 0.29] } 3... d6 { [%eval 0.3] } 4. Nf3 { [%eval 0.31] } 4... Nxe4 { [%eval 0.27] } 5. Nc3 { [%eval 0.17] } 5... Nf6 { [%eval 0.36] } 6. d4 { [%eval 0.3] } 6... Be7 { [%eval 0.32] } 7. Bd3 { [%eval 0.3] } 7... O-O { [%eval 0.37] } 8. h3 { [%eval 0.38] } 8... Re8 { [%eval 0.46] } 9. O-O { [%eval 0.42] } 9... h6 { [%eval 0.51] } 10. Re1 { [%eval 0.46] } 10... Bf8 { [%eval 0.59] } 11. Rxe8 { [%eval 0.37] } 11... Qxe8 { [%eval 0.38] } 12. Bf4 { [%eval 0.23] } 12... Nc6 { [%eval 0.48] } 13. Qd2 { [%eval 0.21] } 13... Ne7 { [%eval 0.33] } 14. Re1 { [%eval 0.33] } 14... Be6 { [%eval 0.27] } 15. Ne2 { [%eval 0.16] } 15... Bd5 { [%eval 0.34] } 16. Nh2 { [%eval 0.24] } 16... Qd7 { [%eval 0.66] } 17. c4 { [%eval 0.73] } 17... Be6 { [%eval 0.77] } 18. g4 { [%eval 0.42] } 18... d5 { [%eval 0.44] } 19. c5 { [%eval 0.35] } 19... Ne4 { [%eval 0.59] } 20. Qc1 { [%eval 0.47] } 20... Nc6 { [%eval 0.73] } 21. f3 { [%eval 0.79] } 21... Nf6 { [%eval 0.76] } 22. Be3 { [%eval 0.31] } 22... Re8 { [%eval 0.65] } 23. f4 { [%eval 0.22] } 23... Qd8 { [%eval 0.05] } 24. Nf3 { [%eval -0.05] } 24... Ne4 { [%eval 0.21] } 25. f5 { [%eval 0.24] } 25... Bc8 { [%eval 0.75] } 26. Nf4 { [%eval 0.58] } 26... Nb8 { [%eval 1.3] } 27. b4 { [%eval 1.24] } 27... c6 { [%eval 1.29] } 28. Ne5 { [%eval 1.03] } 28... Nf6 { [%eval 1.35] } 29. Bf2 { [%eval 1.26] } 29... Nbd7 { [%eval 2.26] } 30. Kg2 { [%eval 2.34] } 30... Re7 { [%eval 3.28] } 31. Bh4 { [%eval 3.06] } 31... Qc7 { [%eval 4.62] } 32. Nxf7 { [%eval 4.75] } 32... Rxf7 { [%eval 4.57] } 33. Ne6 { [%eval 3.73] } 33... Qb8 { [%eval 5.68] } 34. Bg3 { [%eval 5.68] } 34... Qa8 { [%eval 5.35] } 35. Nc7 { [%eval 5.34] } 35... Qb8 { [%eval 6.28] } 36. Ne6 { [%eval 5.83] } 36... Qa8 { [%eval 5.44] } 37. Nc7 { [%eval 5.44] } 37... Qb8 { [%eval 6.47] } 38. Nxd5 { [%eval 6.16] } 38... Qa8 { [%eval 7.88] } 39. Nc7 { [%eval 7.56] } 39... Qb8 { [%eval 7.77] } 40. Ne6 { [%eval 6.84] } 40... Qa8 { [%eval 7.43] } 41. Nc7 { [%eval 7.82] } 41... Qb8 { [%eval 7.85] } 42. Bc4 { [%eval 7.83] } 42... b5 { [%eval 7.75] } 43. Bxf7+ { [%eval 7.74] } 43... Kxf7 { [%eval 7.9] } 44. Qe3 { [%eval 8.28] } 44... Kg8 { [%eval 8.59] } 45. Qb3+ { [%eval 8.49] } 45... Kh8 { [%eval 8.08] } 46. Qf7 { [%eval 8.5] } 46... Bb7 { [%eval 11.8] } 47. Ne8 { [%eval 11.66] } 47... Qd8 { [%eval 11.58] } 48. Bc7 { [%eval 10.98] } *\n\n\n",
+      "analysis": [
+        {
+          "eval": 18
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 18
+        },
+        {
+          "eval": 34
+        },
+        {
+          "eval": 29
+        },
+        {
+          "eval": 30
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 27
+        },
+        {
+          "eval": 17
+        },
+        {
+          "eval": 36
+        },
+        {
+          "eval": 30
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 30
+        },
+        {
+          "eval": 37
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 46
+        },
+        {
+          "eval": 42
+        },
+        {
+          "eval": 51
+        },
+        {
+          "eval": 46
+        },
+        {
+          "eval": 59
+        },
+        {
+          "eval": 37
+        },
+        {
+          "eval": 38
+        },
+        {
+          "eval": 23
+        },
+        {
+          "eval": 48
+        },
+        {
+          "eval": 21
+        },
+        {
+          "eval": 33
+        },
+        {
+          "eval": 33
+        },
+        {
+          "eval": 27
+        },
+        {
+          "eval": 16
+        },
+        {
+          "eval": 34
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 66
+        },
+        {
+          "eval": 73
+        },
+        {
+          "eval": 77
+        },
+        {
+          "eval": 42
+        },
+        {
+          "eval": 44
+        },
+        {
+          "eval": 35
+        },
+        {
+          "eval": 59
+        },
+        {
+          "eval": 47
+        },
+        {
+          "eval": 73
+        },
+        {
+          "eval": 79
+        },
+        {
+          "eval": 76
+        },
+        {
+          "eval": 31
+        },
+        {
+          "eval": 65
+        },
+        {
+          "eval": 22
+        },
+        {
+          "eval": 5
+        },
+        {
+          "eval": -5
+        },
+        {
+          "eval": 21
+        },
+        {
+          "eval": 24
+        },
+        {
+          "eval": 75
+        },
+        {
+          "eval": 58
+        },
+        {
+          "eval": 130,
+          "best": "c6b4",
+          "variation": "Nb4 Bb1 Nc6 Nh5 g6 fxg6 fxg6 Nf4 g5 Nh5 Be6 b4",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Nb4 was best."
+          }
+        },
+        {
+          "eval": 124
+        },
+        {
+          "eval": 129
+        },
+        {
+          "eval": 103
+        },
+        {
+          "eval": 135
+        },
+        {
+          "eval": 126
+        },
+        {
+          "eval": 226,
+          "best": "a7a5",
+          "variation": "a5 a3 axb4 axb4 Qc7 Bg3 b6 h4 Nbd7 g5 hxg5 hxg5",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. a5 was best."
+          }
+        },
+        {
+          "eval": 234
+        },
+        {
+          "eval": 328,
+          "best": "d7e5",
+          "variation": "Nxe5 dxe5 Ne4 Bxe4 dxe4 Rxe4 Be7 Qc3 Bg5 Bg3 Qd1 Re1",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Nxe5 was best."
+          }
+        },
+        {
+          "eval": 306
+        },
+        {
+          "eval": 462,
+          "best": "b7b6",
+          "variation": "b6 Ne6 Qe8 Nxc6 fxe6 Nxe7+ Bxe7 Rxe6 bxc5 dxc5 Qf7 Rc6",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. b6 was best."
+          }
+        },
+        {
+          "eval": 475
+        },
+        {
+          "eval": 457
+        },
+        {
+          "eval": 373
+        },
+        {
+          "eval": 568,
+          "best": "d7c5",
+          "variation": "Nxc5 dxc5 Qd7 Bxf6 Rxf6 h4 Qf7 Qe3 h5 g5 Rxf5 Bxf5",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Nxc5 was best."
+          }
+        },
+        {
+          "eval": 568
+        },
+        {
+          "eval": 535
+        },
+        {
+          "eval": 534
+        },
+        {
+          "eval": 628
+        },
+        {
+          "eval": 583
+        },
+        {
+          "eval": 544
+        },
+        {
+          "eval": 544
+        },
+        {
+          "eval": 647
+        },
+        {
+          "eval": 616
+        },
+        {
+          "eval": 788
+        },
+        {
+          "eval": 756
+        },
+        {
+          "eval": 777
+        },
+        {
+          "eval": 684
+        },
+        {
+          "eval": 743
+        },
+        {
+          "eval": 782
+        },
+        {
+          "eval": 785
+        },
+        {
+          "eval": 783
+        },
+        {
+          "eval": 775
+        },
+        {
+          "eval": 774
+        },
+        {
+          "eval": 790
+        },
+        {
+          "eval": 828
+        },
+        {
+          "eval": 859
+        },
+        {
+          "eval": 849
+        },
+        {
+          "eval": 808
+        },
+        {
+          "eval": 850
+        },
+        {
+          "eval": 1180
+        },
+        {
+          "eval": 1166
+        },
+        {
+          "eval": 1158
+        },
+        {
+          "eval": 1098
+        }
+      ],
+      "import": {}
+    }
+  ]
 }
