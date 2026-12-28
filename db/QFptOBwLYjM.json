@@ -69,5 +69,221 @@
   "lichessMasters": {
     "reason": "NOT_FOUND",
     "retrievedAt": "2026-12-04T17:55:39.692Z"
-  }
+  },
+  "lichessGameEval": [
+    {
+      "id": "7neKpvQk",
+      "rated": false,
+      "variant": "standard",
+      "speed": "correspondence",
+      "perf": "correspondence",
+      "createdAt": 1621349391626,
+      "lastMoveAt": 1621349391626,
+      "status": "started",
+      "source": "import",
+      "players": {
+        "white": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 3,
+            "mistake": 0,
+            "blunder": 0,
+            "acpl": 22,
+            "accuracy": 93
+          }
+        },
+        "black": {
+          "name": "?",
+          "analysis": {
+            "inaccuracy": 1,
+            "mistake": 0,
+            "blunder": 2,
+            "acpl": 69,
+            "accuracy": 66
+          }
+        }
+      },
+      "opening": {
+        "eco": "B97",
+        "name": "Sicilian Defense: Najdorf Variation, Poisoned Pawn Variation",
+        "ply": 14
+      },
+      "moves": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Bg5 e6 f4 Qb6 Qd2 Qxb2 Nb3 Qa3 Bxf6 gxf6 Be2 Nc6 O-O Bd7 Bh5 Bg7 Rf3 O-O Raf1 Na5 Rh3 Nxb3 axb3 Rac8 Kh1 f5 exf5 Qb4 f6 Bxf6 f5 Rxc3 Rg3+ Kh8 Qh6",
+      "pgn": "[Event \"Import\"]\n[Site \"https://lichess.org/game/7neKpvQk\"]\n[Date \"2021.05.18\"]\n[Round \"-\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n[GameId \"7neKpvQk\"]\n[UTCDate \"2021.05.18\"]\n[UTCTime \"14:49:51\"]\n[WhiteElo \"?\"]\n[BlackElo \"?\"]\n[Variant \"Standard\"]\n[TimeControl \"-\"]\n[ECO \"B97\"]\n[Opening \"Sicilian Defense: Najdorf Variation, Poisoned Pawn Variation\"]\n[Termination \"Unterminated\"]\n\n1. e4 { [%eval 0.24] } 1... c5 { [%eval 0.32] } 2. Nf3 { [%eval 0.0] } 2... d6 { [%eval 0.0] } 3. d4 { [%eval 0.23] } 3... cxd4 { [%eval 0.13] } 4. Nxd4 { [%eval 0.0] } 4... Nf6 { [%eval 0.14] } 5. Nc3 { [%eval 0.0] } 5... a6 { [%eval 0.05] } 6. Bg5 { [%eval 0.0] } 6... e6 { [%eval 0.0] } 7. f4 { [%eval 0.0] } 7... Qb6 { [%eval 0.0] } 8. Qd2 { [%eval -0.1] } 8... Qxb2 { [%eval -0.12] } 9. Nb3 { [%eval -0.41] } 9... Qa3 { [%eval -0.4] } 10. Bxf6 { [%eval -0.18] } 10... gxf6 { [%eval -0.06] } 11. Be2 { [%eval -0.54] } 11... Nc6 { [%eval -0.61] } 12. O-O { [%eval -0.45] } 12... Bd7 { [%eval 0.0] } 13. Bh5 { [%eval -0.81] } 13... Bg7 { [%eval -0.89] } 14. Rf3 { [%eval -0.77] } 14... O-O { [%eval -0.81] } 15. Raf1 { [%eval -1.02] } 15... Na5 { [%eval -0.15] } 16. Rh3 { [%eval -0.57] } 16... Nxb3 { [%eval -0.97] } 17. axb3 { [%eval -0.85] } 17... Rac8 { [%eval -0.79] } 18. Kh1 { [%eval -1.1] } 18... f5 { [%eval -1.64] } 19. exf5 { [%eval -1.3] } 19... Qb4 { [%eval -1.65] } 20. f6 { [%eval -2.55] } 20... Bxf6 { [%eval -2.49] } 21. f5 { [%eval -3.3] } 21... Rxc3 { [%eval 0.0] } 22. Rg3+ { [%eval 0.0] } 22... Kh8 { [%eval #4] } 23. Qh6 { [%eval #3] } *\n\n\n",
+      "analysis": [
+        {
+          "eval": 24
+        },
+        {
+          "eval": 32
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 23
+        },
+        {
+          "eval": 13
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 14
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 5
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": -10
+        },
+        {
+          "eval": -12
+        },
+        {
+          "eval": -41
+        },
+        {
+          "eval": -40
+        },
+        {
+          "eval": -18
+        },
+        {
+          "eval": -6
+        },
+        {
+          "eval": -54
+        },
+        {
+          "eval": -61
+        },
+        {
+          "eval": -45
+        },
+        {
+          "eval": 0
+        },
+        {
+          "eval": -81,
+          "best": "c3b1",
+          "variation": "Nb1 Qa4 Qe3 Bg7 Nc3 Qa3 Rfd1 O-O Nb1 Qa4 Nc3",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Nb1 was best."
+          }
+        },
+        {
+          "eval": -89
+        },
+        {
+          "eval": -77
+        },
+        {
+          "eval": -81
+        },
+        {
+          "eval": -102
+        },
+        {
+          "eval": -15,
+          "best": "a8c8",
+          "variation": "Rac8 Rd1",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Rac8 was best."
+          }
+        },
+        {
+          "eval": -57
+        },
+        {
+          "eval": -97
+        },
+        {
+          "eval": -85
+        },
+        {
+          "eval": -79
+        },
+        {
+          "eval": -110
+        },
+        {
+          "eval": -164
+        },
+        {
+          "eval": -130
+        },
+        {
+          "eval": -165
+        },
+        {
+          "eval": -255,
+          "best": "f1f3",
+          "variation": "Rff3 exf5",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Rff3 was best."
+          }
+        },
+        {
+          "eval": -249
+        },
+        {
+          "eval": -330,
+          "best": "f1f3",
+          "variation": "Rff3 Kh8",
+          "judgment": {
+            "name": "Inaccuracy",
+            "comment": "Inaccuracy. Rff3 was best."
+          }
+        },
+        {
+          "eval": 0,
+          "best": "e6f5",
+          "variation": "exf5 Qh6",
+          "judgment": {
+            "name": "Blunder",
+            "comment": "Blunder. exf5 was best."
+          }
+        },
+        {
+          "eval": 0
+        },
+        {
+          "mate": 4,
+          "best": "f6g7",
+          "variation": "Bg7 Rxg7+ Kxg7 Qg5+ Kh8 Qf6+ Kg8 Qg5+",
+          "judgment": {
+            "name": "Blunder",
+            "comment": "Checkmate is now unavoidable. Bg7 was best."
+          }
+        },
+        {
+          "mate": 3
+        }
+      ],
+      "import": {}
+    }
+  ]
 }
